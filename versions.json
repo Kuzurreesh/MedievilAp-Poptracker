@@ -1,6 +1,14 @@
 {
     "versions": [
         {
+            "package_version": "0.9.2",
+            "download_url": "https://github.com/Kuzurreesh/MedievilAp-Poptracker/archive/refs/tags/v0.9.2.zip",
+            "sha256": "5157f217b86413bb207134f245a18d15d4c12174fb46df4cc9b8f2174803d2e6",
+            "changelog": [
+                "Shop Location Count"
+            ]
+        },
+        {
             "package_version": "0.9.1",
             "download_url": "https://github.com/Kuzurreesh/MedievilAp-Poptracker/archive/refs/tags/v0.9.1.zip",
             "sha256": "d8e1ae7efc07fe11382ab74f829f182e8fec544099bf2d45e8d4d17e5be1b3e5",
