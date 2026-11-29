@@ -8,7 +8,7 @@
         ],
         "access_rules": [
             "skullkey, @Hilltop Mausoleum/Clear/Cleared: Hilltop Mausoleum, $Keysanity",
-            "skullkey, progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, rtgicon"
+            "skullkey, progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], rtgicon"
         ],
         "children": [
             {
@@ -69,7 +69,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Hilltop Mausoleum/Clear/Cleared: Hilltop Mausoleum, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, rtgicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], rtgicon"
                 ],
                 "map_locations": [
                     {
@@ -109,7 +109,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Hilltop Mausoleum/Clear/Cleared: Hilltop Mausoleum, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, rtgicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], rtgicon"
                 ],
                 "map_locations": [
                     {
@@ -129,7 +129,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Hilltop Mausoleum/Clear/Cleared: Hilltop Mausoleum, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, rtgicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], rtgicon"
                 ],
                 "map_locations": [
                     {
@@ -149,7 +149,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Hilltop Mausoleum/Clear/Cleared: Hilltop Mausoleum, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, rtgicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], rtgicon"
                 ],
                 "map_locations": [
                     {
@@ -169,7 +169,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Hilltop Mausoleum/Clear/Cleared: Hilltop Mausoleum, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, rtgicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], rtgicon"
                 ],
                 "map_locations": [
                     {
@@ -197,7 +197,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Hilltop Mausoleum/Clear/Cleared: Hilltop Mausoleum, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, rtgicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], rtgicon"
                 ],
                 "map_locations": [
                     {
@@ -279,7 +279,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Hilltop Mausoleum/Clear/Cleared: Hilltop Mausoleum, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, rtgicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], rtgicon"
                 ],
                 "map_locations": [
                     {
@@ -314,7 +314,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Hilltop Mausoleum/Clear/Cleared: Hilltop Mausoleum, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, rtgicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], rtgicon"
                 ],
                 "map_locations": [
                     {
@@ -348,7 +348,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Hilltop Mausoleum/Clear/Cleared: Hilltop Mausoleum, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, rtgicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], rtgicon"
                 ],
                 "map_locations": [
                     {
@@ -407,7 +407,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Hilltop Mausoleum/Clear/Cleared: Hilltop Mausoleum, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, rtgicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], rtgicon"
                 ],
                 "map_locations": [
                     {
@@ -433,7 +433,7 @@
             {
                 "name": "Merchant Gargoyle Cliff",
                 "access_rules": [
-                    "$ReturnStar"
+                    "[$ReturnStar]"
                 ],
                 "map_locations": [
                     {

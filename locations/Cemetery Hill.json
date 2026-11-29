@@ -6,7 +6,7 @@
         "visibility_rules":["HUD"],
         "access_rules": [
             "@The Graveyard/Clear/Cleared: The Graveyard, $Keysanity",
-            "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, hillicon"
+            "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], hillicon"
         ],
         "children": [
             {

@@ -97,6 +97,7 @@ function onClear(slot_data)
 
     -- Autotracking options
     if slot_data["options"] then
+        --print(dump_table(slot_data))
         local otable = slot_data["options"]
         local amount = 0
 
@@ -137,6 +138,10 @@ function onClear(slot_data)
             ScriptHost:AddWatchForCode("ant2", "enchanticon", AntUnlock)
             keysanity:SetOverlayFontSize(14)
             keysanity.BadgeText = otable["keysanity_starting_keys"]
+        else
+            for index, value in ipairs(KEY_UNLOCKS) do
+                Tracker:FindObjectForCode(value).Active = true
+            end
         end
         Tracker:FindObjectForCode("booksanity").Active = otable["booksanity"]
         Tracker:FindObjectForCode("gargoylesanity").Active = otable["gargoylesanity"]

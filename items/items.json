@@ -1171,6 +1171,7 @@
         "name": "Keysanity",
         "type": "progressive_toggle",
         "loop": true,
+        "initial_active_state": false,
         "stages": [
             {
                 "name": "Keysanity",

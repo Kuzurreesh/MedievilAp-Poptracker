@@ -6,7 +6,7 @@
         "visibility_rules":["HUD"],
         "access_rules": [
             "@Sleeping Village/Clear/Cleared: Sleeping Village, $Keysanity",
-            "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, groundsicon"
+            "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], groundsicon"
         ],
         "children": [
             {

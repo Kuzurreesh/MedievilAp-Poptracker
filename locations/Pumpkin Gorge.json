@@ -6,7 +6,7 @@
         "visibility_rules":["HUD"],
         "access_rules": [
             "@Scarecrow Fields/Clear/Cleared: Scarecrow Fields, bash, $Keysanity",
-            "progression_option, bash, @Dan's Crypt/Clear/Cleared: Dan's Crypt, gorgeicon"
+            "progression_option, bash, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], gorgeicon"
         ],
         "children": [
             {
@@ -126,7 +126,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Scarecrow Fields/Clear/Cleared: Scarecrow Fields, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, gorgeicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], gorgeicon"
                 ],
                 "map_locations": [
                     {
@@ -168,7 +168,7 @@
                 "parent": "Dan's Crypt",
                 "access_rules": [
                     "@Scarecrow Fields/Clear/Cleared: Scarecrow Fields, $Keysanity",
-                    "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, gorgeicon"
+                    "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], gorgeicon"
                 ],
                 "map_locations": [
                     {

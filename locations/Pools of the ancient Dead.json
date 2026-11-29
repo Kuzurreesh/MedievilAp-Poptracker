@@ -6,7 +6,7 @@
         "visibility_rules":["HUD"],
         "access_rules": [
             "@Enchanted Earth/Clear/Cleared: Enchanted Earth, $Keysanity",
-            "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, padicon"
+            "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], padicon"
         ],
         "children": [
             {

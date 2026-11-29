@@ -6,7 +6,7 @@
         "visibility_rules":["HUD"],
         "access_rules": [
             "@Pools of the Ancient Dead/Clear/Cleared: Pools of the Ancient Dead, $Keysanity",
-            "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, lakeicon"
+            "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], lakeicon"
         ],
         "children": [
             {

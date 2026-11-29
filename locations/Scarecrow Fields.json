@@ -8,7 +8,7 @@
         ],
         "access_rules": [
             "@Return to the Graveyard/Clear/Cleared: Return to the Graveyard, $Keysanity",
-            "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, scareicon"
+            "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], scareicon"
         ],
         "children": [
             {

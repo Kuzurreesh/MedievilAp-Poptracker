@@ -6,7 +6,7 @@
         "visibility_rules":["HUD"],
         "access_rules": [
             "@The Crystal Caves/Clear/Cleared: The Crystal Caves, $Keysanity",
-            "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, gallowsicon"
+            "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], gallowsicon"
         ],
         "children": [
             {

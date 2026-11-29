@@ -6,7 +6,7 @@
         "visibility_rules":["HUD"],
         "access_rules": [
             "@Asylum Grounds/Clear/Cleared: Asylum Grounds, [imp], $Keysanity",
-            "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, [imp], asylumicon"
+            "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], [imp], asylumicon"
         ],
         "children": [
             {

@@ -6,7 +6,7 @@
         "visibility_rules":["HUD"],
         "access_rules": [
             "@The Lake/Clear/Cleared: The Lake, $Keysanity",
-            "progression_option, @Dan's Crypt/Clear/Cleared: Dan's Crypt, crystalicon"
+            "progression_option, [@Dan's Crypt/Clear/Cleared: Dan's Crypt], crystalicon"
         ],
         "children": [
             {
